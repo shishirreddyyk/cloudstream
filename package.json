@@ -1,0 +1,29 @@
+{
+  "name": "cloudstream",
+  "version": "1.0.0",
+  "description": "Serverless, event-driven data ingestion pipeline on AWS (S3 -> Lambda -> SQS -> DynamoDB) with at-least-once delivery, idempotent writes, dead-letter queue, and exponential-backoff retry. Runs fully in-memory for local development or deploys to real AWS via Terraform.",
+  "type": "module",
+  "scripts": {
+    "demo": "node src/local/demo.js",
+    "loadtest": "node src/local/loadtest.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "aws",
+    "serverless",
+    "lambda",
+    "sqs",
+    "dynamodb",
+    "distributed-systems",
+    "idempotency",
+    "dead-letter-queue"
+  ],
+  "author": "Sai Shishir Koppula",
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.600.0",
+    "@aws-sdk/client-sqs": "^3.600.0",
+    "@aws-sdk/client-dynamodb": "^3.600.0",
+    "@aws-sdk/lib-dynamodb": "^3.600.0"
+  }
+}
